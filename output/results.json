@@ -6,7 +6,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.755373",
+      "published": "2026-11-29T02:51:47.413444",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -39,7 +39,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.755369",
+      "published": "2026-11-29T02:51:47.413439",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -67,12 +67,12 @@
       "ai_generated": true
     },
     {
-      "title": "Donegal Group CEO Kevin Burke sells $461,424 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
+      "title": "Health in Tech executive sells $10,733 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.854605",
+      "published": "2026-11-29T02:51:47.990448",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -107,7 +107,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.755373",
+      "published": "2026-11-29T02:51:47.413444",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -140,7 +140,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.755369",
+      "published": "2026-11-29T02:51:47.413439",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -173,7 +173,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.755372",
+      "published": "2026-11-29T02:51:47.413442",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -200,12 +200,12 @@
       "ai_generated": true
     },
     {
-      "title": "Donegal Group CEO Kevin Burke sells $461,424 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/donegal-group-ceo-kevin-burke-sells-461424-in-common-stock-93CH-5054402",
+      "title": "Health in Tech executive sells $10,733 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/health-in-tech-executive-sells-10733-in-stock-93CH-5054477",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.854605",
+      "published": "2026-11-29T02:51:47.990448",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -233,18 +233,18 @@
       "ai_generated": true
     },
     {
-      "title": "T Stamp president Andrew Carl Gowasack buys $4,850 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/t-stamp-president-andrew-carl-gowasack-buys-4850-in-company-stock-93CH-5054387",
+      "title": "Saba Capital sells $472,305 in PIMCO dynamic income strategy fund",
+      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-sells-472305-in-pimco-dynamic-income-strategy-fund-93CH-5054470",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.854607",
+      "published": "2026-11-29T02:51:47.990454",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
         "novelty": 2.7,
         "timeliness": 3.0,
-        "relevance": 5.5,
+        "relevance": 3.3000000000000003,
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
@@ -256,9 +256,9 @@
         "macro_sensitivity": 2.0999999999999996,
         "policy_surprise": 2.7,
         "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
+        "institutional_correlation": 2.0
       },
-      "total_score": 42.0,
+      "total_score": 40.6,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 5,
@@ -270,7 +270,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.755360",
+      "published": "2026-11-29T02:51:47.413432",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -302,7 +302,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.755370",
+      "published": "2026-11-29T02:51:47.413441",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -329,12 +329,12 @@
       "ai_generated": true
     },
     {
-      "title": "Taiwan’s ruling party gains ground in local elections watched by China",
-      "link": "https://www.investing.com/news/stock-market-news/taiwans-ruling-party-gains-ground-in-local-elections-watched-by-china-93CH-5054403",
+      "title": "Iran war threatens Saudi energy infrastructure as Houthi attacks intensify",
+      "link": "https://www.investing.com/news/economy-news/iran-war-threatens-saudi-energy-infrastructure-as-houthi-attacks-intensify-5054480",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-11-28T21:12:49.854595",
+      "published": "2026-11-29T02:51:47.990434",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-11-28T21:12:49.886585",
+  "timestamp": "2026-11-29T02:51:48.024346",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
