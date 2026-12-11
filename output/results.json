@@ -1,12 +1,12 @@
 {
   "headlines": [
     {
-      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.194833",
+      "published": "2026-12-11T21:39:54.867853",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -34,12 +34,12 @@
       "ai_generated": true
     },
     {
-      "title": "Why is Royal Caribbean Cruises stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-cruises-stock-rallying-today-93CH-5082373",
+      "title": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.986916",
+      "published": "2026-12-11T21:39:55.382277",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -67,12 +67,12 @@
       "ai_generated": true
     },
     {
-      "title": "Why is Carnival stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-carnival-stock-rallying-today-93CH-5082368",
+      "title": "Ambiq Micro director Joseph A. Tautges sells $45,084 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/ambiq-micro-director-joseph-a-tautges-sells-45084-in-stock-93CH-5082708",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.986921",
+      "published": "2026-12-11T21:39:55.382279",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -102,12 +102,12 @@
   ],
   "briefs": [
     {
-      "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
+      "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
+      "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.194833",
+      "published": "2026-12-11T21:39:54.867853",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -135,12 +135,12 @@
       "ai_generated": true
     },
     {
-      "title": "Why is Royal Caribbean Cruises stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-royal-caribbean-cruises-stock-rallying-today-93CH-5082373",
+      "title": "U.S. stocks mixed at close of trade; Dow Jones Industrial Average down 0.32%",
+      "link": "https://www.investing.com/news/stock-market-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-down-032-5082709",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.986916",
+      "published": "2026-12-11T21:39:55.382277",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -168,12 +168,12 @@
       "ai_generated": true
     },
     {
-      "title": "Why is Carnival stock rallying today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-carnival-stock-rallying-today-93CH-5082368",
+      "title": "Ambiq Micro director Joseph A. Tautges sells $45,084 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/ambiq-micro-director-joseph-a-tautges-sells-45084-in-stock-93CH-5082708",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.986921",
+      "published": "2026-12-11T21:39:55.382279",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -206,7 +206,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.194824",
+      "published": "2026-12-11T21:39:54.867862",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -238,7 +238,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.194829",
+      "published": "2026-12-11T21:39:54.867864",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -270,7 +270,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.194830",
+      "published": "2026-12-11T21:39:54.867866",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -302,7 +302,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.194832",
+      "published": "2026-12-11T21:39:54.867868",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -329,12 +329,12 @@
       "ai_generated": true
     },
     {
-      "title": "SEC declares FreeCast resale amendment effective, enabling shareholder sales",
-      "link": "https://www.investing.com/news/sec-filings/sec-declares-freecast-resale-amendment-effective-enabling-shareholder-sales-93CH-5082374",
+      "title": "Court lifts restraining order on Cable One’s Mega Broadband acquisition",
+      "link": "https://www.investing.com/news/sec-filings/court-lifts-restraining-order-on-cable-ones-mega-broadband-acquisition-93CH-5082720",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-11T16:14:59.986909",
+      "published": "2026-12-11T21:39:55.382251",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-11T16:15:00.017461",
+  "timestamp": "2026-12-11T21:39:55.420045",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
