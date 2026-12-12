@@ -6,7 +6,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-12T06:41:27.841027",
+      "published": "2026-12-12T11:43:36.753700",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -34,12 +34,12 @@
       "ai_generated": true
     },
     {
-      "title": "Ethan Allen director Steve Oblak buys $70,780 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ethan-allen-director-steve-oblak-buys-70780-in-company-stock-93CH-5083319",
+      "title": "WisdomTree officer sells $40,950 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-12T06:41:28.271078",
+      "published": "2026-12-12T11:43:37.238086",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -72,7 +72,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-12T06:41:27.841033",
+      "published": "2026-12-12T11:43:36.753706",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -107,7 +107,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-12T06:41:27.841027",
+      "published": "2026-12-12T11:43:36.753700",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -140,7 +140,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-12T06:41:27.841033",
+      "published": "2026-12-12T11:43:36.753706",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -168,12 +168,12 @@
       "ai_generated": true
     },
     {
-      "title": "Ethan Allen director Steve Oblak buys $70,780 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/ethan-allen-director-steve-oblak-buys-70780-in-company-stock-93CH-5083319",
+      "title": "WisdomTree officer sells $40,950 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/wisdomtree-officer-sells-40950-in-common-stock-93CH-5083482",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-12T06:41:28.271078",
+      "published": "2026-12-12T11:43:37.238086",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -201,12 +201,12 @@
       "ai_generated": true
     },
     {
-      "title": "Teladoc Health CEO Charles Divita III sells $135,636 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/teladoc-health-ceo-charles-divita-iii-sells-135636-in-stock-93CH-5083318",
+      "title": "Vivmark residential director sells $6.55 million in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/vivmark-residential-director-sells-655-million-in-stock-93CH-5083473",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-12T06:41:28.271085",
+      "published": "2026-12-12T11:43:37.238096",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -233,12 +233,12 @@
       "ai_generated": true
     },
     {
-      "title": "Cra international officer sells over $531,000 in company stock",
-      "link": "https://www.investing.com/news/insider-trading-news/cra-international-officer-sells-over-531000-in-company-stock-93CH-5083317",
+      "title": "European stocks risk lagging U.S. equities in 2027 as AI trade recovers",
+      "link": "https://www.investing.com/news/stock-market-news/european-stocks-risk-lagging-us-equities-in-2027-as-ai-trade-recovers-5083459",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-12T06:41:28.271087",
+      "published": "2026-12-12T11:43:37.238099",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -265,18 +265,18 @@
       "ai_generated": true
     },
     {
-      "title": "Tango Therapeutics R&D chief sells $240,000 in common stock",
-      "link": "https://www.investing.com/news/insider-trading-news/tango-therapeutics-rd-chief-sells-240000-in-common-stock-93CH-5083316",
+      "title": "Celsius Holdings: how InvestingPro called a 64% gain in 22 months",
+      "link": "https://www.investing.com/news/investment-ideas/celsius-holdings-how-investingpro-called-a-64-gain-in-22-months-93CH-5083463",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-12T06:41:28.271088",
+      "published": "2026-12-12T11:43:37.238097",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
         "novelty": 2.7,
         "timeliness": 3.0,
-        "relevance": 5.5,
+        "relevance": 3.3000000000000003,
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
@@ -288,9 +288,9 @@
         "macro_sensitivity": 2.0999999999999996,
         "policy_surprise": 2.7,
         "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
+        "institutional_correlation": 2.0
       },
-      "total_score": 42.0,
+      "total_score": 40.6,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 6,
@@ -302,7 +302,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-12T06:41:27.841035",
+      "published": "2026-12-12T11:43:36.753708",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -334,7 +334,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-12T06:41:27.841036",
+      "published": "2026-12-12T11:43:36.753709",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-12T06:41:28.300509",
+  "timestamp": "2026-12-12T11:43:37.269006",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
