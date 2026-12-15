@@ -1,12 +1,12 @@
 {
   "headlines": [
     {
-      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
-      "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+      "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.013098",
+      "published": "2026-12-15T15:56:00.305317",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -34,12 +34,12 @@
       "ai_generated": true
     },
     {
-      "title": "Zimmer Biomet stock rating upgraded by BMO Capital on sales progress, raised price target to $119",
-      "link": "https://www.investing.com/news/analyst-ratings/zimmer-biomet-stock-rating-upgraded-by-bmo-capital-on-sales-progress-raised-price-target-to-119-93CH-5086911",
+      "title": "Northern Trust Corp stock hits 52-week low at 16.49 USD",
+      "link": "https://www.investing.com/news/company-news/northern-trust-corp-stock-hits-52week-low-at-1649-usd-93CH-5087869",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.396342",
+      "published": "2026-12-15T15:56:00.679166",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -67,12 +67,12 @@
       "ai_generated": true
     },
     {
-      "title": "BTIG initiates VEON stock coverage with Buy rating, $111 target",
-      "link": "https://www.investing.com/news/analyst-ratings/btig-initiates-veon-stock-coverage-with-buy-rating-111-target-93CH-5086912",
+      "title": "Why is Icahn Enterprises stock sliding nearly 20% today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-icahn-enterprises-stock-sliding-nearly-20-today-93CH-5087868",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.396349",
+      "published": "2026-12-15T15:56:00.679178",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -102,12 +102,12 @@
   ],
   "briefs": [
     {
-      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
-      "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
+      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
+      "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.013098",
+      "published": "2026-12-15T15:56:00.305317",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -135,12 +135,12 @@
       "ai_generated": true
     },
     {
-      "title": "Zimmer Biomet stock rating upgraded by BMO Capital on sales progress, raised price target to $119",
-      "link": "https://www.investing.com/news/analyst-ratings/zimmer-biomet-stock-rating-upgraded-by-bmo-capital-on-sales-progress-raised-price-target-to-119-93CH-5086911",
+      "title": "Northern Trust Corp stock hits 52-week low at 16.49 USD",
+      "link": "https://www.investing.com/news/company-news/northern-trust-corp-stock-hits-52week-low-at-1649-usd-93CH-5087869",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.396342",
+      "published": "2026-12-15T15:56:00.679166",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -168,12 +168,12 @@
       "ai_generated": true
     },
     {
-      "title": "BTIG initiates VEON stock coverage with Buy rating, $111 target",
-      "link": "https://www.investing.com/news/analyst-ratings/btig-initiates-veon-stock-coverage-with-buy-rating-111-target-93CH-5086912",
+      "title": "Why is Icahn Enterprises stock sliding nearly 20% today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-icahn-enterprises-stock-sliding-nearly-20-today-93CH-5087868",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.396349",
+      "published": "2026-12-15T15:56:00.679178",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -201,22 +201,22 @@
       "ai_generated": true
     },
     {
-      "title": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
-      "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "Why is State Street stock sliding today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-state-street-stock-sliding-today-93CH-5087867",
+      "source_id": "investing",
+      "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.013090",
+      "published": "2026-12-15T15:56:00.679181",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
         "novelty": 2.7,
         "timeliness": 3.0,
-        "relevance": 3.3000000000000003,
+        "relevance": 5.5,
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 2.8000000000000003,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -226,29 +226,29 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 40.04,
+      "total_score": 42.0,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 4,
       "ai_generated": true
     },
     {
-      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
-      "link": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "Why is uniQure stock gaining today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-uniqure-stock-gaining-today-93CH-5087866",
+      "source_id": "investing",
+      "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.013095",
+      "published": "2026-12-15T15:56:00.679183",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
         "novelty": 2.7,
         "timeliness": 3.0,
-        "relevance": 3.3000000000000003,
+        "relevance": 5.5,
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 2.8000000000000003,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -258,19 +258,19 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 40.04,
+      "total_score": 42.0,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 5,
       "ai_generated": true
     },
     {
-      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
-      "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+      "title": "Live updates: Bitcoin trading near $45,000, recovering from overnight plunge",
+      "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.013096",
+      "published": "2026-12-15T15:56:00.305321",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -283,26 +283,26 @@
         "source_reliability": 3.04,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
-        "volatility_impact": 2.4000000000000004,
+        "volatility_impact": 4.0,
         "asset_coverage": 1.7999999999999998,
         "macro_sensitivity": 2.0999999999999996,
         "policy_surprise": 2.7,
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 40.04,
+      "total_score": 41.64,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 6,
       "ai_generated": true
     },
     {
-      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+      "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.013097",
+      "published": "2026-12-15T15:56:00.305305",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -329,12 +329,12 @@
       "ai_generated": true
     },
     {
-      "title": "RWS FY26 slides: organic growth returns, shares drop on flat margin guide",
-      "link": "https://www.investing.com/news/company-news/rws-fy26-slides-organic-growth-returns-shares-drop-on-flat-margin-guide-93CH-5086910",
-      "source_id": "investing",
-      "source_name": "Investing.com",
+      "title": "Treasury's financial surveillance dragnet just hit a wall",
+      "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T10:56:49.396351",
+      "published": "2026-12-15T15:56:00.305314",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -344,7 +344,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 2.8000000000000003,
+        "source_reliability": 3.04,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -354,7 +354,7 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 39.8,
+      "total_score": 40.04,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 8,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-15T10:56:49.424688",
+  "timestamp": "2026-12-15T15:56:00.720022",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
