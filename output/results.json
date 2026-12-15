@@ -1,12 +1,12 @@
 {
   "headlines": [
     {
-      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
-      "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.305317",
+      "published": "2026-12-15T20:08:21.309899",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -24,9 +24,9 @@
         "macro_sensitivity": 2.0999999999999996,
         "policy_surprise": 2.7,
         "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
+        "institutional_correlation": 2.0
       },
-      "total_score": 42.24,
+      "total_score": 43.04,
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 1,
@@ -34,12 +34,12 @@
       "ai_generated": true
     },
     {
-      "title": "Northern Trust Corp stock hits 52-week low at 16.49 USD",
-      "link": "https://www.investing.com/news/company-news/northern-trust-corp-stock-hits-52week-low-at-1649-usd-93CH-5087869",
+      "title": "Why is Veradermics stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-veradermics-stock-surging-today-93CH-5088125",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.679166",
+      "published": "2026-12-15T20:08:21.889352",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -67,12 +67,12 @@
       "ai_generated": true
     },
     {
-      "title": "Why is Icahn Enterprises stock sliding nearly 20% today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-icahn-enterprises-stock-sliding-nearly-20-today-93CH-5087868",
+      "title": "Oracle jumps but US stocks decline as oil weighs",
+      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.679178",
+      "published": "2026-12-15T20:08:21.889364",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -102,12 +102,12 @@
   ],
   "briefs": [
     {
-      "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
-      "link": "https://www.coindesk.com/business/2026/12/15/kraken-pulls-backing-from-usd345-million-spac-that-relied-on-its-crypto-industry-connections",
+      "title": "WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization",
+      "link": "https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.305317",
+      "published": "2026-12-15T20:08:21.309899",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -125,9 +125,9 @@
         "macro_sensitivity": 2.0999999999999996,
         "policy_surprise": 2.7,
         "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
+        "institutional_correlation": 2.0
       },
-      "total_score": 42.24,
+      "total_score": 43.04,
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 1,
@@ -135,12 +135,12 @@
       "ai_generated": true
     },
     {
-      "title": "Northern Trust Corp stock hits 52-week low at 16.49 USD",
-      "link": "https://www.investing.com/news/company-news/northern-trust-corp-stock-hits-52week-low-at-1649-usd-93CH-5087869",
+      "title": "Why is Veradermics stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-veradermics-stock-surging-today-93CH-5088125",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.679166",
+      "published": "2026-12-15T20:08:21.889352",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -168,12 +168,12 @@
       "ai_generated": true
     },
     {
-      "title": "Why is Icahn Enterprises stock sliding nearly 20% today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-icahn-enterprises-stock-sliding-nearly-20-today-93CH-5087868",
+      "title": "Oracle jumps but US stocks decline as oil weighs",
+      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.679178",
+      "published": "2026-12-15T20:08:21.889364",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -201,76 +201,12 @@
       "ai_generated": true
     },
     {
-      "title": "Why is State Street stock sliding today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-state-street-stock-sliding-today-93CH-5087867",
-      "source_id": "investing",
-      "source_name": "Investing.com",
-      "authority": 4,
-      "published": "2026-12-15T15:56:00.679181",
-      "dim_scores": {
-        "authority": 4.0,
-        "impact": 3.9000000000000004,
-        "novelty": 2.7,
-        "timeliness": 3.0,
-        "relevance": 5.5,
-        "verifiability": 2.7,
-        "information_density": 2.0999999999999996,
-        "sentiment_polarity": 1.5,
-        "source_reliability": 2.8000000000000003,
-        "diversity_bonus": 1.2000000000000002,
-        "viral_potential": 0.8999999999999999,
-        "volatility_impact": 2.4000000000000004,
-        "asset_coverage": 1.7999999999999998,
-        "macro_sensitivity": 2.0999999999999996,
-        "policy_surprise": 2.7,
-        "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
-      },
-      "total_score": 42.0,
-      "selected_for_headline": false,
-      "selected_for_brief": true,
-      "brief_rank": 4,
-      "ai_generated": true
-    },
-    {
-      "title": "Why is uniQure stock gaining today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-uniqure-stock-gaining-today-93CH-5087866",
-      "source_id": "investing",
-      "source_name": "Investing.com",
-      "authority": 4,
-      "published": "2026-12-15T15:56:00.679183",
-      "dim_scores": {
-        "authority": 4.0,
-        "impact": 3.9000000000000004,
-        "novelty": 2.7,
-        "timeliness": 3.0,
-        "relevance": 5.5,
-        "verifiability": 2.7,
-        "information_density": 2.0999999999999996,
-        "sentiment_polarity": 1.5,
-        "source_reliability": 2.8000000000000003,
-        "diversity_bonus": 1.2000000000000002,
-        "viral_potential": 0.8999999999999999,
-        "volatility_impact": 2.4000000000000004,
-        "asset_coverage": 1.7999999999999998,
-        "macro_sensitivity": 2.0999999999999996,
-        "policy_surprise": 2.7,
-        "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
-      },
-      "total_score": 42.0,
-      "selected_for_headline": false,
-      "selected_for_brief": true,
-      "brief_rank": 5,
-      "ai_generated": true
-    },
-    {
-      "title": "Live updates: Bitcoin trading near $45,000, recovering from overnight plunge",
-      "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+      "title": "U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.305321",
+      "published": "2026-12-15T20:08:21.309907",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -283,17 +219,49 @@
         "source_reliability": 3.04,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
-        "volatility_impact": 4.0,
+        "volatility_impact": 2.4000000000000004,
         "asset_coverage": 1.7999999999999998,
         "macro_sensitivity": 2.0999999999999996,
         "policy_surprise": 2.7,
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 41.64,
+      "total_score": 40.04,
       "selected_for_headline": false,
       "selected_for_brief": true,
-      "brief_rank": 6,
+      "brief_rank": 4,
+      "ai_generated": true
+    },
+    {
+      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+      "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk",
+      "authority": 4,
+      "published": "2026-12-15T20:08:21.309910",
+      "dim_scores": {
+        "authority": 4.0,
+        "impact": 3.9000000000000004,
+        "novelty": 2.7,
+        "timeliness": 3.0,
+        "relevance": 3.3000000000000003,
+        "verifiability": 2.7,
+        "information_density": 2.0999999999999996,
+        "sentiment_polarity": 1.5,
+        "source_reliability": 3.04,
+        "diversity_bonus": 1.2000000000000002,
+        "viral_potential": 0.8999999999999999,
+        "volatility_impact": 2.4000000000000004,
+        "asset_coverage": 1.7999999999999998,
+        "macro_sensitivity": 2.0999999999999996,
+        "policy_surprise": 2.7,
+        "cross_market_contagion": 1.5,
+        "institutional_correlation": 1.2000000000000002
+      },
+      "total_score": 40.04,
+      "selected_for_headline": false,
+      "selected_for_brief": true,
+      "brief_rank": 5,
       "ai_generated": true
     },
     {
@@ -302,7 +270,39 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.305305",
+      "published": "2026-12-15T20:08:21.309912",
+      "dim_scores": {
+        "authority": 4.0,
+        "impact": 3.9000000000000004,
+        "novelty": 2.7,
+        "timeliness": 3.0,
+        "relevance": 3.3000000000000003,
+        "verifiability": 2.7,
+        "information_density": 2.0999999999999996,
+        "sentiment_polarity": 1.5,
+        "source_reliability": 3.04,
+        "diversity_bonus": 1.2000000000000002,
+        "viral_potential": 0.8999999999999999,
+        "volatility_impact": 2.4000000000000004,
+        "asset_coverage": 1.7999999999999998,
+        "macro_sensitivity": 2.0999999999999996,
+        "policy_surprise": 2.7,
+        "cross_market_contagion": 1.5,
+        "institutional_correlation": 1.2000000000000002
+      },
+      "total_score": 40.04,
+      "selected_for_headline": false,
+      "selected_for_brief": true,
+      "brief_rank": 6,
+      "ai_generated": true
+    },
+    {
+      "title": "Treasury's financial surveillance dragnet just hit a wall",
+      "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk",
+      "authority": 4,
+      "published": "2026-12-15T20:08:21.309914",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -329,12 +329,12 @@
       "ai_generated": true
     },
     {
-      "title": "Treasury's financial surveillance dragnet just hit a wall",
-      "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "US regulators tell Congress consumers’ money is safe amid rising cyber risks",
+      "link": "https://www.investing.com/news/economy-news/us-regulators-tell-congress-consumers-money-is-safe-amid-rising-cyber-risks-5088064",
+      "source_id": "investing",
+      "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T15:56:00.305314",
+      "published": "2026-12-15T20:08:21.889359",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -344,7 +344,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 2.8000000000000003,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -354,7 +354,7 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 40.04,
+      "total_score": 39.8,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 8,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-15T15:56:00.720022",
+  "timestamp": "2026-12-15T20:08:21.927832",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
