@@ -1,12 +1,12 @@
 {
   "headlines": [
     {
-      "title": "In the age of AI, cryptography cannot stand still",
-      "link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-14T21:55:38.317363",
+      "published": "2026-12-15T10:56:49.013098",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -34,12 +34,12 @@
       "ai_generated": true
     },
     {
-      "title": "Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal",
-      "link": "https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-5085932",
+      "title": "Zimmer Biomet stock rating upgraded by BMO Capital on sales progress, raised price target to $119",
+      "link": "https://www.investing.com/news/analyst-ratings/zimmer-biomet-stock-rating-upgraded-by-bmo-capital-on-sales-progress-raised-price-target-to-119-93CH-5086911",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-14T21:55:39.081980",
+      "published": "2026-12-15T10:56:49.396342",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -63,16 +63,16 @@
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 2,
-      "brief_rank": 3,
+      "brief_rank": 2,
       "ai_generated": true
     },
     {
-      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
-      "link": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "BTIG initiates VEON stock coverage with Buy rating, $111 target",
+      "link": "https://www.investing.com/news/analyst-ratings/btig-initiates-veon-stock-coverage-with-buy-rating-111-target-93CH-5086912",
+      "source_id": "investing",
+      "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-14T21:55:38.317368",
+      "published": "2026-12-15T10:56:49.396349",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -82,7 +82,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 2.8000000000000003,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -92,22 +92,22 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 42.24,
+      "total_score": 42.0,
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 3,
-      "brief_rank": 2,
+      "brief_rank": 3,
       "ai_generated": true
     }
   ],
   "briefs": [
     {
-      "title": "In the age of AI, cryptography cannot stand still",
-      "link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
+      "title": "Twenty-four U.S. states sue CFTC over prediction markets 'public interest' rule",
+      "link": "https://www.coindesk.com/policy/2026/12/14/twenty-four-u-s-states-sue-cftc-over-prediction-markets-public-interest-rule",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-14T21:55:38.317363",
+      "published": "2026-12-15T10:56:49.013098",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -135,45 +135,12 @@
       "ai_generated": true
     },
     {
-      "title": "Crypto’s tough IPO market could push more firms to sell in 2027, investment bank Houlihan Lokey says",
-      "link": "https://www.coindesk.com/business/2026/12/14/crypto-s-tough-ipo-market-could-push-more-firms-to-sell-in-2027-houlihan-lokey-says",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
-      "authority": 4,
-      "published": "2026-12-14T21:55:38.317368",
-      "dim_scores": {
-        "authority": 4.0,
-        "impact": 3.9000000000000004,
-        "novelty": 2.7,
-        "timeliness": 3.0,
-        "relevance": 5.5,
-        "verifiability": 2.7,
-        "information_density": 2.0999999999999996,
-        "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
-        "diversity_bonus": 1.2000000000000002,
-        "viral_potential": 0.8999999999999999,
-        "volatility_impact": 2.4000000000000004,
-        "asset_coverage": 1.7999999999999998,
-        "macro_sensitivity": 2.0999999999999996,
-        "policy_surprise": 2.7,
-        "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
-      },
-      "total_score": 42.24,
-      "selected_for_headline": true,
-      "selected_for_brief": true,
-      "headline_rank": 3,
-      "brief_rank": 2,
-      "ai_generated": true
-    },
-    {
-      "title": "Cloudflare stock rises 4% on $8.6 billion AI infrastructure deal",
-      "link": "https://www.investing.com/news/stock-market-news/cloudflare-stock-rises-4-on-86-billion-ai-infrastructure-deal-5085932",
+      "title": "Zimmer Biomet stock rating upgraded by BMO Capital on sales progress, raised price target to $119",
+      "link": "https://www.investing.com/news/analyst-ratings/zimmer-biomet-stock-rating-upgraded-by-bmo-capital-on-sales-progress-raised-price-target-to-119-93CH-5086911",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-14T21:55:39.081980",
+      "published": "2026-12-15T10:56:49.396342",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -197,16 +164,16 @@
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 2,
-      "brief_rank": 3,
+      "brief_rank": 2,
       "ai_generated": true
     },
     {
-      "title": "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 1.01%",
-      "link": "https://www.investing.com/news/stock-market-news/us-stocks-lower-at-close-of-trade-dow-jones-industrial-average-down-101-5085935",
+      "title": "BTIG initiates VEON stock coverage with Buy rating, $111 target",
+      "link": "https://www.investing.com/news/analyst-ratings/btig-initiates-veon-stock-coverage-with-buy-rating-111-target-93CH-5086912",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-14T21:55:39.081982",
+      "published": "2026-12-15T10:56:49.396349",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -227,18 +194,51 @@
         "institutional_correlation": 1.2000000000000002
       },
       "total_score": 42.0,
+      "selected_for_headline": true,
+      "selected_for_brief": true,
+      "headline_rank": 3,
+      "brief_rank": 3,
+      "ai_generated": true
+    },
+    {
+      "title": "Live news: bitcoin rebounds to $45,000 as dollar eyes eighth weekly gain",
+      "link": "https://www.coindesk.com/markets/2026/12/15/live-news-bitcoin-slides-below-usd45-000-as-dollar-eyes-eighth-weekly-gain",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk",
+      "authority": 4,
+      "published": "2026-12-15T10:56:49.013090",
+      "dim_scores": {
+        "authority": 4.0,
+        "impact": 3.9000000000000004,
+        "novelty": 2.7,
+        "timeliness": 3.0,
+        "relevance": 3.3000000000000003,
+        "verifiability": 2.7,
+        "information_density": 2.0999999999999996,
+        "sentiment_polarity": 1.5,
+        "source_reliability": 3.04,
+        "diversity_bonus": 1.2000000000000002,
+        "viral_potential": 0.8999999999999999,
+        "volatility_impact": 2.4000000000000004,
+        "asset_coverage": 1.7999999999999998,
+        "macro_sensitivity": 2.0999999999999996,
+        "policy_surprise": 2.7,
+        "cross_market_contagion": 1.5,
+        "institutional_correlation": 1.2000000000000002
+      },
+      "total_score": 40.04,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 4,
       "ai_generated": true
     },
     {
-      "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
-      "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+      "title": "Nvidia gives Amazon nearly a year to pay for AI chips as shares hit new lows",
+      "link": "https://www.coindesk.com/markets/2026/12/15/nvidia-gives-amazon-nearly-a-year-to-pay-for-ai-chips-as-shares-hit-new-lows",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-14T21:55:38.317352",
+      "published": "2026-12-15T10:56:49.013095",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -265,12 +265,12 @@
       "ai_generated": true
     },
     {
-      "title": "Massachusetts' top court re-opens door for state to halt Kalshi sports betting",
-      "link": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
+      "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+      "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-14T21:55:38.317361",
+      "published": "2026-12-15T10:56:49.013096",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -297,12 +297,12 @@
       "ai_generated": true
     },
     {
-      "title": "Bitcoin has bounced from its lows, but history suggests the recovery could take months",
-      "link": "https://www.coindesk.com/markets/2026/12/10/bitcoin-has-bounced-from-its-lows-but-history-suggests-the-recovery-could-take-months",
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-14T21:55:38.317365",
+      "published": "2026-12-15T10:56:49.013097",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -329,12 +329,12 @@
       "ai_generated": true
     },
     {
-      "title": "SpaceX shares donated to 2 million Trump accounts",
-      "link": "https://www.investing.com/news/economy-news/spacex-shares-donated-to-2-million-trump-accounts-5085468",
+      "title": "RWS FY26 slides: organic growth returns, shares drop on flat margin guide",
+      "link": "https://www.investing.com/news/company-news/rws-fy26-slides-organic-growth-returns-shares-drop-on-flat-margin-guide-93CH-5086910",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-14T21:55:39.081965",
+      "published": "2026-12-15T10:56:49.396351",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-14T21:55:39.122530",
+  "timestamp": "2026-12-15T10:56:49.424688",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
