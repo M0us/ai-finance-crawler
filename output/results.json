@@ -6,7 +6,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.309899",
+      "published": "2026-12-16T00:53:17.827674",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -34,12 +34,12 @@
       "ai_generated": true
     },
     {
-      "title": "Why is Veradermics stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-veradermics-stock-surging-today-93CH-5088125",
+      "title": "Protagonist Therapeutics CEO sells $147k in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/protagonist-therapeutics-ceo-sells-147k-in-company-stock-93CH-5088648",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.889352",
+      "published": "2026-12-16T00:53:18.402239",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -63,16 +63,16 @@
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 2,
-      "brief_rank": 2,
+      "brief_rank": 3,
       "ai_generated": true
     },
     {
-      "title": "Oracle jumps but US stocks decline as oil weighs",
-      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
-      "source_id": "investing",
-      "source_name": "Investing.com",
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.889364",
+      "published": "2026-12-16T00:53:17.827666",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -82,7 +82,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 2.8000000000000003,
+        "source_reliability": 3.04,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -92,11 +92,11 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 42.0,
+      "total_score": 42.24,
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 3,
-      "brief_rank": 3,
+      "brief_rank": 2,
       "ai_generated": true
     }
   ],
@@ -107,7 +107,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.309899",
+      "published": "2026-12-16T00:53:17.827674",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -135,12 +135,45 @@
       "ai_generated": true
     },
     {
-      "title": "Why is Veradermics stock surging today?",
-      "link": "https://www.investing.com/news/stock-market-news/why-is-veradermics-stock-surging-today-93CH-5088125",
+      "title": "U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk",
+      "authority": 4,
+      "published": "2026-12-16T00:53:17.827666",
+      "dim_scores": {
+        "authority": 4.0,
+        "impact": 3.9000000000000004,
+        "novelty": 2.7,
+        "timeliness": 3.0,
+        "relevance": 5.5,
+        "verifiability": 2.7,
+        "information_density": 2.0999999999999996,
+        "sentiment_polarity": 1.5,
+        "source_reliability": 3.04,
+        "diversity_bonus": 1.2000000000000002,
+        "viral_potential": 0.8999999999999999,
+        "volatility_impact": 2.4000000000000004,
+        "asset_coverage": 1.7999999999999998,
+        "macro_sensitivity": 2.0999999999999996,
+        "policy_surprise": 2.7,
+        "cross_market_contagion": 1.5,
+        "institutional_correlation": 1.2000000000000002
+      },
+      "total_score": 42.24,
+      "selected_for_headline": true,
+      "selected_for_brief": true,
+      "headline_rank": 3,
+      "brief_rank": 2,
+      "ai_generated": true
+    },
+    {
+      "title": "Protagonist Therapeutics CEO sells $147k in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/protagonist-therapeutics-ceo-sells-147k-in-company-stock-93CH-5088648",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.889352",
+      "published": "2026-12-16T00:53:18.402239",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -164,16 +197,16 @@
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 2,
-      "brief_rank": 2,
+      "brief_rank": 3,
       "ai_generated": true
     },
     {
-      "title": "Oracle jumps but US stocks decline as oil weighs",
-      "link": "https://www.investing.com/news/stock-market-news/wall-st-futures-rebound-as-oracle-results-ease-ai-nervousness-5087039",
+      "title": "Industrial Logistics Properties Trust director buys $887,014 in stock",
+      "link": "https://www.investing.com/news/insider-trading-news/industrial-logistics-properties-trust-director-buys-887014-in-stock-93CH-5088647",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.889364",
+      "published": "2026-12-16T00:53:18.402240",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -194,10 +227,9 @@
         "institutional_correlation": 1.2000000000000002
       },
       "total_score": 42.0,
-      "selected_for_headline": true,
+      "selected_for_headline": false,
       "selected_for_brief": true,
-      "headline_rank": 3,
-      "brief_rank": 3,
+      "brief_rank": 4,
       "ai_generated": true
     },
     {
@@ -206,39 +238,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.309907",
-      "dim_scores": {
-        "authority": 4.0,
-        "impact": 3.9000000000000004,
-        "novelty": 2.7,
-        "timeliness": 3.0,
-        "relevance": 3.3000000000000003,
-        "verifiability": 2.7,
-        "information_density": 2.0999999999999996,
-        "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
-        "diversity_bonus": 1.2000000000000002,
-        "viral_potential": 0.8999999999999999,
-        "volatility_impact": 2.4000000000000004,
-        "asset_coverage": 1.7999999999999998,
-        "macro_sensitivity": 2.0999999999999996,
-        "policy_surprise": 2.7,
-        "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
-      },
-      "total_score": 40.04,
-      "selected_for_headline": false,
-      "selected_for_brief": true,
-      "brief_rank": 4,
-      "ai_generated": true
-    },
-    {
-      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
-      "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
-      "authority": 4,
-      "published": "2026-12-15T20:08:21.309910",
+      "published": "2026-12-16T00:53:17.827677",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -265,12 +265,12 @@
       "ai_generated": true
     },
     {
-      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
-      "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
+      "title": "Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield product",
+      "link": "https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.309912",
+      "published": "2026-12-16T00:53:17.827678",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -297,12 +297,12 @@
       "ai_generated": true
     },
     {
-      "title": "Treasury's financial surveillance dragnet just hit a wall",
-      "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+      "title": "Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'",
+      "link": "https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.309914",
+      "published": "2026-12-16T00:53:17.827680",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -329,12 +329,12 @@
       "ai_generated": true
     },
     {
-      "title": "US regulators tell Congress consumers’ money is safe amid rising cyber risks",
-      "link": "https://www.investing.com/news/economy-news/us-regulators-tell-congress-consumers-money-is-safe-amid-rising-cyber-risks-5088064",
+      "title": "Japan Dec manufacturing activity hits four-month high, PMI shows",
+      "link": "https://www.investing.com/news/economic-indicators/japan-dec-manufacturing-activity-hits-fourmonth-high-pmi-shows-5088654",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-15T20:08:21.889359",
+      "published": "2026-12-16T00:53:18.402227",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-15T20:08:21.927832",
+  "timestamp": "2026-12-16T00:53:18.437164",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
