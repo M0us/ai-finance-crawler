@@ -1,12 +1,12 @@
 {
   "headlines": [
     {
-      "title": "Brazilian director’s death at 30 puts mpox outbreak in spotlight",
-      "link": "https://www.investing.com/news/stock-market-news/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight-5090909",
+      "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
+      "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T02:04:11.065461",
+      "published": "2026-12-17T07:00:40.752124",
       "dim_scores": {
         "authority": 4.0,
         "impact": 6.5,
@@ -39,7 +39,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T02:04:10.542743",
+      "published": "2026-12-17T07:00:40.162377",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -67,12 +67,12 @@
       "ai_generated": true
     },
     {
-      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-      "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "Restaurant Brands executive sells $364,440 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/restaurant-brands-executive-sells-364440-in-common-stock-93CH-5091737",
+      "source_id": "investing",
+      "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T02:04:10.542744",
+      "published": "2026-12-17T07:00:40.752118",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -82,7 +82,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 2.8000000000000003,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -92,7 +92,7 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 42.24,
+      "total_score": 42.0,
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 3,
@@ -102,12 +102,12 @@
   ],
   "briefs": [
     {
-      "title": "Brazilian director’s death at 30 puts mpox outbreak in spotlight",
-      "link": "https://www.investing.com/news/stock-market-news/brazilian-directors-death-at-30-puts-mpox-outbreak-in-spotlight-5090909",
+      "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
+      "link": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T02:04:11.065461",
+      "published": "2026-12-17T07:00:40.752124",
       "dim_scores": {
         "authority": 4.0,
         "impact": 6.5,
@@ -140,7 +140,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T02:04:10.542743",
+      "published": "2026-12-17T07:00:40.162377",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -168,12 +168,12 @@
       "ai_generated": true
     },
     {
-      "title": "2026 in review: War in Iran, AI euphoria, and crypto capitulation",
-      "link": "https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "Restaurant Brands executive sells $364,440 in common stock",
+      "link": "https://www.investing.com/news/insider-trading-news/restaurant-brands-executive-sells-364440-in-common-stock-93CH-5091737",
+      "source_id": "investing",
+      "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T02:04:10.542744",
+      "published": "2026-12-17T07:00:40.752118",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -183,7 +183,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 2.8000000000000003,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -193,7 +193,7 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 42.24,
+      "total_score": 42.0,
       "selected_for_headline": true,
       "selected_for_brief": true,
       "headline_rank": 3,
@@ -201,12 +201,12 @@
       "ai_generated": true
     },
     {
-      "title": "Stocks rally ahead on cues from Wall Street, central banks loom",
-      "link": "https://www.investing.com/news/economy-news/stocks-rally-ahead-on-cues-from-wall-street-central-banks-loom-5091426",
+      "title": "Oportun at noble capital markets conference: growth returns with discipline",
+      "link": "https://www.investing.com/news/transcripts/oportun-at-noble-capital-markets-conference-growth-returns-with-discipline-93CH-5091730",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T02:04:11.065446",
+      "published": "2026-12-17T07:00:40.752122",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -233,12 +233,12 @@
       "ai_generated": true
     },
     {
-      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
-      "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
+      "title": "Major privacy coin debuts quantum defenses on its mainnet",
+      "link": "https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T02:04:10.542732",
+      "published": "2026-12-17T07:00:40.162364",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -265,12 +265,12 @@
       "ai_generated": true
     },
     {
-      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
-      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+      "title": "Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off",
+      "link": "https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T02:04:10.542740",
+      "published": "2026-12-17T07:00:40.162372",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -297,12 +297,12 @@
       "ai_generated": true
     },
     {
-      "title": "For the first time in three years, bitcoin is falling harder than other coins",
-      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "title": "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC",
+      "link": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T02:04:10.542742",
+      "published": "2026-12-17T07:00:40.162374",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -329,12 +329,12 @@
       "ai_generated": true
     },
     {
-      "title": "TSMC confirms new $22.6 billion factory in Texas",
-      "link": "https://www.investing.com/news/stock-market-news/tsmc-confirms-new-226-billion-factory-in-texas-5091302",
-      "source_id": "investing",
-      "source_name": "Investing.com",
+      "title": "For the first time in three years, bitcoin is falling harder than other coins",
+      "link": "https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T02:04:11.065458",
+      "published": "2026-12-17T07:00:40.162375",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -344,7 +344,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 2.8000000000000003,
+        "source_reliability": 3.04,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -354,7 +354,7 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 39.8,
+      "total_score": 40.04,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 8,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-17T02:04:11.094037",
+  "timestamp": "2026-12-17T07:00:40.785717",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
