@@ -1,18 +1,18 @@
 {
   "headlines": [
     {
-      "title": "Fed officials united on inflation fight, but keeping rate view cards close",
-      "link": "https://www.investing.com/news/economy-news/feds-hammack-says-a-few-more-rate-hikes-needed-5092442",
+      "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T18:34:36.459312",
+      "published": "2026-12-18T01:15:49.526690",
       "dim_scores": {
         "authority": 4.0,
-        "impact": 6.5,
+        "impact": 3.9000000000000004,
         "novelty": 2.7,
         "timeliness": 3.0,
-        "relevance": 3.3000000000000003,
+        "relevance": 5.5,
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
@@ -21,8 +21,8 @@
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
         "asset_coverage": 1.7999999999999998,
-        "macro_sensitivity": 3.5,
-        "policy_surprise": 2.7,
+        "macro_sensitivity": 2.0999999999999996,
+        "policy_surprise": 4.5,
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
@@ -39,7 +39,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T18:34:35.688114",
+      "published": "2026-12-18T01:15:49.087762",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -72,7 +72,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T18:34:35.688116",
+      "published": "2026-12-18T01:15:49.087764",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -102,18 +102,18 @@
   ],
   "briefs": [
     {
-      "title": "Fed officials united on inflation fight, but keeping rate view cards close",
-      "link": "https://www.investing.com/news/economy-news/feds-hammack-says-a-few-more-rate-hikes-needed-5092442",
+      "title": "U.S. stock futures fall; Micron slides past upbeat earnings",
+      "link": "https://www.investing.com/news/stock-market-news/us-stock-futures-fall-micron-slides-past-upbeat-earnings-5093970",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T18:34:36.459312",
+      "published": "2026-12-18T01:15:49.526690",
       "dim_scores": {
         "authority": 4.0,
-        "impact": 6.5,
+        "impact": 3.9000000000000004,
         "novelty": 2.7,
         "timeliness": 3.0,
-        "relevance": 3.3000000000000003,
+        "relevance": 5.5,
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
@@ -122,8 +122,8 @@
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
         "asset_coverage": 1.7999999999999998,
-        "macro_sensitivity": 3.5,
-        "policy_surprise": 2.7,
+        "macro_sensitivity": 2.0999999999999996,
+        "policy_surprise": 4.5,
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
@@ -140,7 +140,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T18:34:35.688114",
+      "published": "2026-12-18T01:15:49.087762",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -173,7 +173,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T18:34:35.688116",
+      "published": "2026-12-18T01:15:49.087764",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -201,12 +201,12 @@
       "ai_generated": true
     },
     {
-      "title": "Bausch Health stock price target raised to $9 by Raymond James on FCF strength",
-      "link": "https://www.investing.com/news/analyst-ratings/bausch-health-stock-price-target-raised-to-9-by-raymond-james-on-fcf-strength-93CH-5093253",
+      "title": "Why is Reddit stock falling after-hours today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-reddit-stock-falling-afterhours-today-93CH-5093982",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T18:34:36.459314",
+      "published": "2026-12-18T01:15:49.526670",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -233,12 +233,12 @@
       "ai_generated": true
     },
     {
-      "title": "Oportun Financial stock price target raised to $15 by B.Riley on EPS growth",
-      "link": "https://www.investing.com/news/analyst-ratings/oportun-financial-stock-price-target-raised-to-15-by-briley-on-eps-growth-93CH-5093252",
+      "title": "Why is Pro Medicus stock surging today?",
+      "link": "https://www.investing.com/news/stock-market-news/why-is-pro-medicus-stock-surging-today-93CH-5093981",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T18:34:36.459316",
+      "published": "2026-12-18T01:15:49.526684",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -265,22 +265,22 @@
       "ai_generated": true
     },
     {
-      "title": "Coinbase’s Base enlists Aave, Uniswap and 31 others to prepare for quantum threats",
-      "link": "https://www.coindesk.com/tech/2026/12/17/coinbase-s-base-enlists-aave-uniswap-and-31-others-to-prepare-for-quantum-threats",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "Saba Capital buys $880,271 in BlackRock TCP Capital stock",
+      "link": "https://www.investing.com/news/insider-trading-news/saba-capital-buys-880271-in-blackrock-tcp-capital-stock-93CH-5093980",
+      "source_id": "investing",
+      "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-17T18:34:35.688108",
+      "published": "2026-12-18T01:15:49.526688",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
         "novelty": 2.7,
         "timeliness": 3.0,
-        "relevance": 3.3000000000000003,
+        "relevance": 5.5,
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 2.8000000000000003,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -290,19 +290,19 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 40.04,
+      "total_score": 42.0,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 6,
       "ai_generated": true
     },
     {
-      "title": "Kraken's parent bets on tokenization to help private companies raise capital without an IPO",
-      "link": "https://www.coindesk.com/tokenization/2026/12/16/kraken-parent-wants-to-help-private-companies-raise-money-through-tokenization-without-going-public",
+      "title": "UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027",
+      "link": "https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-17T18:34:35.688118",
+      "published": "2026-12-18T01:15:49.087759",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -320,21 +320,21 @@
         "macro_sensitivity": 2.0999999999999996,
         "policy_surprise": 2.7,
         "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
+        "institutional_correlation": 2.0
       },
-      "total_score": 40.04,
+      "total_score": 40.84,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 7,
       "ai_generated": true
     },
     {
-      "title": "Bitcoin's scariest signal is here and it has a bullish history",
-      "link": "https://www.coindesk.com/daybook-us/2026/12/17/bitcoin-s-scariest-signal-is-here-and-it-has-a-bullish-history",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "Welfare-optimal epidemic control can increase the private burden of distancing",
+      "link": "https://arxiv.org/abs/2612.25181",
+      "source_id": "arxiv",
+      "source_name": "arXiv",
       "authority": 4,
-      "published": "2026-12-17T18:34:35.688120",
+      "published": "2026-12-18T01:15:49.421317",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -344,7 +344,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 3.2,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -354,7 +354,7 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 40.04,
+      "total_score": 40.2,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 8,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-17T18:34:36.493201",
+  "timestamp": "2026-12-18T01:15:49.560769",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
