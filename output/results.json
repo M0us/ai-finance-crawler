@@ -6,7 +6,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.271982",
+      "published": "2026-12-31T02:14:24.399893",
       "dim_scores": {
         "authority": 4.0,
         "impact": 6.5,
@@ -34,12 +34,12 @@
       "ai_generated": true
     },
     {
-      "title": "Intellinetics director Paul Seid buys $30,000 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/intellinetics-director-paul-seid-buys-30000-in-stock-93CH-5108348",
+      "title": "Major owner sells $5.9M of Optimum Communications stock",
+      "link": "https://www.investing.com/news/insider-trading-news/major-owner-sells-59m-of-optimum-communications-stock-93CH-5108413",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.494023",
+      "published": "2026-12-31T02:14:24.547092",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -72,7 +72,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.271989",
+      "published": "2026-12-31T02:14:24.399897",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -107,7 +107,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.271982",
+      "published": "2026-12-31T02:14:24.399893",
       "dim_scores": {
         "authority": 4.0,
         "impact": 6.5,
@@ -140,7 +140,7 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.271989",
+      "published": "2026-12-31T02:14:24.399897",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -168,12 +168,12 @@
       "ai_generated": true
     },
     {
-      "title": "Intellinetics director Paul Seid buys $30,000 in stock",
-      "link": "https://www.investing.com/news/insider-trading-news/intellinetics-director-paul-seid-buys-30000-in-stock-93CH-5108348",
+      "title": "Major owner sells $5.9M of Optimum Communications stock",
+      "link": "https://www.investing.com/news/insider-trading-news/major-owner-sells-59m-of-optimum-communications-stock-93CH-5108413",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.494023",
+      "published": "2026-12-31T02:14:24.547092",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -201,12 +201,12 @@
       "ai_generated": true
     },
     {
-      "title": "Lument Finance Trust updates ownership limits for directors and shareholders",
-      "link": "https://www.investing.com/news/sec-filings/lument-finance-trust-updates-ownership-limits-for-directors-and-shareholders-93CH-5108337",
+      "title": "Freenome CEO Aaron Elliott sells $137k in company stock",
+      "link": "https://www.investing.com/news/insider-trading-news/freenome-ceo-aaron-elliott-sells-137k-in-company-stock-93CH-5108405",
       "source_id": "investing",
       "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.494027",
+      "published": "2026-12-31T02:14:24.547095",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -233,44 +233,12 @@
       "ai_generated": true
     },
     {
-      "title": "Data Storage Corp shareholders approve share increase and stock plan amendment",
-      "link": "https://www.investing.com/news/sec-filings/data-storage-corp-shareholders-approve-share-increase-and-stock-plan-amendment-93CH-5108335",
-      "source_id": "investing",
-      "source_name": "Investing.com",
-      "authority": 4,
-      "published": "2026-12-30T23:40:04.494030",
-      "dim_scores": {
-        "authority": 4.0,
-        "impact": 3.9000000000000004,
-        "novelty": 2.7,
-        "timeliness": 3.0,
-        "relevance": 5.5,
-        "verifiability": 2.7,
-        "information_density": 2.0999999999999996,
-        "sentiment_polarity": 1.5,
-        "source_reliability": 2.8000000000000003,
-        "diversity_bonus": 1.2000000000000002,
-        "viral_potential": 0.8999999999999999,
-        "volatility_impact": 2.4000000000000004,
-        "asset_coverage": 1.7999999999999998,
-        "macro_sensitivity": 2.0999999999999996,
-        "policy_surprise": 2.7,
-        "cross_market_contagion": 1.5,
-        "institutional_correlation": 1.2000000000000002
-      },
-      "total_score": 42.0,
-      "selected_for_headline": false,
-      "selected_for_brief": true,
-      "brief_rank": 5,
-      "ai_generated": true
-    },
-    {
       "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
       "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.271986",
+      "published": "2026-12-31T02:14:24.399896",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -293,7 +261,7 @@
       "total_score": 40.84,
       "selected_for_headline": false,
       "selected_for_brief": true,
-      "brief_rank": 6,
+      "brief_rank": 5,
       "ai_generated": true
     },
     {
@@ -302,7 +270,39 @@
       "source_id": "coindesk",
       "source_name": "CoinDesk",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.271975",
+      "published": "2026-12-31T02:14:24.399885",
+      "dim_scores": {
+        "authority": 4.0,
+        "impact": 3.9000000000000004,
+        "novelty": 2.7,
+        "timeliness": 3.0,
+        "relevance": 3.3000000000000003,
+        "verifiability": 2.7,
+        "information_density": 2.0999999999999996,
+        "sentiment_polarity": 1.5,
+        "source_reliability": 3.04,
+        "diversity_bonus": 1.2000000000000002,
+        "viral_potential": 0.8999999999999999,
+        "volatility_impact": 2.4000000000000004,
+        "asset_coverage": 1.7999999999999998,
+        "macro_sensitivity": 2.0999999999999996,
+        "policy_surprise": 2.7,
+        "cross_market_contagion": 1.5,
+        "institutional_correlation": 1.2000000000000002
+      },
+      "total_score": 40.04,
+      "selected_for_headline": false,
+      "selected_for_brief": true,
+      "brief_rank": 6,
+      "ai_generated": true
+    },
+    {
+      "title": "New York says new stablecoin regime meets GENIUS Act standards",
+      "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+      "source_id": "coindesk",
+      "source_name": "CoinDesk",
+      "authority": 4,
+      "published": "2026-12-31T02:14:24.399894",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -329,12 +329,12 @@
       "ai_generated": true
     },
     {
-      "title": "New York says new stablecoin regime meets GENIUS Act standards",
-      "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
-      "source_id": "coindesk",
-      "source_name": "CoinDesk",
+      "title": "China’s factory sector extends contraction in December, PMI shows",
+      "link": "https://www.investing.com/news/economy-news/chinas-factory-sector-extends-contraction-in-december-pmi-shows-5108407",
+      "source_id": "investing",
+      "source_name": "Investing.com",
       "authority": 4,
-      "published": "2026-12-30T23:40:04.271984",
+      "published": "2026-12-31T02:14:24.547080",
       "dim_scores": {
         "authority": 4.0,
         "impact": 3.9000000000000004,
@@ -344,7 +344,7 @@
         "verifiability": 2.7,
         "information_density": 2.0999999999999996,
         "sentiment_polarity": 1.5,
-        "source_reliability": 3.04,
+        "source_reliability": 2.8000000000000003,
         "diversity_bonus": 1.2000000000000002,
         "viral_potential": 0.8999999999999999,
         "volatility_impact": 2.4000000000000004,
@@ -354,7 +354,7 @@
         "cross_market_contagion": 1.5,
         "institutional_correlation": 1.2000000000000002
       },
-      "total_score": 40.04,
+      "total_score": 39.8,
       "selected_for_headline": false,
       "selected_for_brief": true,
       "brief_rank": 8,
@@ -362,7 +362,7 @@
     }
   ],
   "cost": 0.10000000000000003,
-  "timestamp": "2026-12-30T23:40:04.533763",
+  "timestamp": "2026-12-31T02:14:24.577814",
   "algorithm": "17-dimension scoring with MMR",
   "training_data": "38 days (2026-04-01 to 2026-05-08)"
 }
